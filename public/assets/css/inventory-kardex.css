@@ -1,0 +1,101 @@
+/* public/assets/css/inventory-kardex.css */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* Microscopic alignment styles */
+.card-dashboard {
+    background: white;
+    border: 0px solid #e2e8f0;
+    border-radius: 1rem;
+
+}
+
+.bg-burgundy-primary {
+    background-color: #800026;
+}
+
+.text-burgundy-primary {
+    color: #800026;
+}
+
+.border-burgundy-primary {
+    border-color: #800026;
+}
+
+/* Stat Card Icon Boxes */
+.icon-box {
+    height: 2.5rem;
+    width: 2.5rem;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Table technical styling for detail view */
+.kardex-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+}
+
+.kardex-table th {
+    padding: 1rem 1.25rem !important;
+    text-align: left !important;
+    font-size: 11px !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    color: #cbd5e1 !important;
+    border-bottom: 1px solid #1e293b !important;
+    background-color: #0f172a !important;
+    white-space: nowrap !important;
+}
+
+.kardex-table td {
+    border-bottom: 1px solid #f1f5f9;
+    padding: 1rem;
+    font-size: 0.875rem;
+    color: #334155;
+    vertical-align: middle;
+}
+
+/* Valuation column tint match */
+.bg-valuation {
+    background-color: rgba(255, 251, 235, 0.4);
+    color: #b45309;
+    font-weight: 600;
+}
+
+.overflow-x-auto::-webkit-scrollbar {
+    height: 6px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+/* Input height overrides */
+.h-input-search {
+    height: 3rem !important;
+}
+
+/* 48px */
+.h-btn-filtrar {
+    height: 2.75rem !important;
+}
+
+/* 44px */

@@ -1,0 +1,168 @@
+/* Reports - Customers Styles */
+.sv-page {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+.sv-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.sv-header h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    margin: 0;
+    letter-spacing: -.025em;
+}
+
+.sv-header p {
+    font-size: .85rem;
+    color: #6b7280;
+    margin: .2rem 0 0;
+}
+
+.sv-controls {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    flex-wrap: wrap;
+}
+
+/* CUSTOM DROPDOWN (Intifact style) */
+.sv-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.sv-dropdown-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: .6rem;
+    padding: .45rem .85rem .45rem .75rem;
+    font-size: .83rem;
+    font-weight: 600;
+    color: #374151;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+    transition: border-color .15s, box-shadow .15s;
+    white-space: nowrap;
+    min-width: 140px;
+}
+
+.sv-dropdown-btn:hover {
+    border-color: #d1d5db;
+}
+
+.sv-dropdown-btn.open {
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, .12);
+}
+
+.sv-dropdown-btn svg.icon {
+    color: #6b7280;
+    flex-shrink: 0;
+}
+
+.sv-dropdown-panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    min-width: 200px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: .6rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .1);
+    z-index: 999;
+    overflow: hidden;
+    padding: .3rem 0;
+}
+
+.sv-dropdown-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .55rem 1rem;
+    font-size: .83rem;
+    color: #374151;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background .1s;
+    gap: 1rem;
+}
+
+.sv-dropdown-option:hover {
+    background: #f9fafb;
+}
+
+.sv-dropdown-option.selected {
+    color: #f59e0b;
+    font-weight: 700;
+    background: #f3f4f6;
+}
+
+.sv-btn-export {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: .6rem;
+    padding: .45rem 1rem;
+    font-size: .8rem;
+    font-weight: 700;
+    color: #374151;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+    transition: all .2s;
+}
+
+.sv-btn-export:hover {
+    background: #f9fafb;
+    border-color: #d1d5db;
+}
+
+/* TABLES */
+.sv-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.sv-thead-custom th {
+    background: #000000;
+    /* Slate 700 - Professional Dark Grey */
+    color: #ffffff !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 10px;
+    padding: 0.85rem 1.5rem;
+    border: none;
+}
+
+.sv-thead-custom th:first-child {
+    border-top-left-radius: 0.75rem;
+    border-bottom-left-radius: 0.75rem;
+}
+
+.sv-thead-custom th:last-child {
+    border-top-right-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
+}
+
+.sv-table tbody td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #f1f5f9;
+}

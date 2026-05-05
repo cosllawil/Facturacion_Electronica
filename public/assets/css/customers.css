@@ -1,0 +1,32 @@
+/* Premium card selection effect */
+label.relative.flex.cursor-pointer.rounded-xl.border {
+    transition: all 0.2s ease;
+}
+
+label.relative.flex.cursor-pointer.rounded-xl.border:hover {
+    background-color: rgba(243, 244, 246, 0.5);
+}
+
+input[type="radio"]:checked+div {
+    transform: scale(1.02);
+}
+
+.bg-primary\/5 {
+    background-color: rgba(144, 0, 40, 0.05); /* Match primary color */
+}
+
+.border-primary {
+    border-color: #A30D2D;
+}
+
+.text-primary {
+    color: #A30D2D;
+}
+
+.bg-primary\/10 {
+    background-color: rgba(144, 0, 40, 0.1);
+}
+
+.ring-primary {
+    --tw-ring-color: #A30D2D;
+}

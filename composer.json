@@ -1,0 +1,13 @@
+{
+    "name": "wcoscol/facturacion-electronica",
+    "description": "Sistema de Facturacion Electronica Peru",
+    "authors": [
+        {
+            "name": "Antigravity",
+            "email": "antigravity@google.com"
+        }
+    ],
+    "require": {
+        "greenter/greenter": "5.0"
+    }
+}

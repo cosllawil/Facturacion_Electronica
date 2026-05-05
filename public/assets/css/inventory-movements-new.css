@@ -1,0 +1,35 @@
+@keyframes scan {
+    0% {
+        top: 0%;
+    }
+    100% {
+        top: 100%;
+    }
+}
+
+/* Force Html5Qrcode elements to fill the container */
+#scanner-container {
+    position: relative;
+}
+
+#scanner-container video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 0 !important;
+}
+
+#scanner-container #qr-shaded-region {
+    display: none !important;
+}
+
+#scanner-container > div {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 100% !important;
+}
+
+#scanner-container img[alt="Info icon"],
+#scanner-container > div > img {
+    display: none !important;
+}

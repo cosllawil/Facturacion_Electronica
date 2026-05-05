@@ -1,0 +1,131 @@
+/* Global Styles and Theme */
+:root {
+    --primary-color: #A30D2D;
+    --burgundy-deep: #801c3d;
+    --bg-gray-light: #F8F9FB;
+}
+
+/* Global Text Selection Restriction */
+* {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+input, textarea, [contenteditable="true"] {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.bg-primary {
+    background-color: var(--primary-color);
+}
+
+.text-primary {
+    color: var(--primary-color);
+}
+
+.border-primary {
+    border-color: var(--primary-color);
+}
+
+/* Custom Checkbox Components */
+.custom-checkbox-active {
+    background-color: var(--burgundy-deep);
+    border-color: var(--burgundy-deep);
+}
+
+/* Alpine x-cloak (prevents flicker) */
+[x-cloak] { 
+    display: none !important; 
+}
+
+/* Sidebar and Navigation */
+.sidebar-active {
+    background-color: rgba(144, 0, 40, 0.05); /* Using primary with opacity */
+    color: var(--primary-color);
+    border-left: 4px solid var(--primary-color);
+    border-radius: 9999px;
+}
+
+.sidebar-item:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+}
+
+/* Animations */
+.animate-in {
+    animation-duration: 0.2s;
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes zoom-in {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.zoom-in {
+    animation-name: zoom-in;
+    animation-fill-mode: both;
+}
+
+/* Centered Layout Utilities */
+.login-bg-gradient {
+    background: radial-gradient(circle at top right, rgba(144, 0, 40, 0.05), transparent),
+                radial-gradient(circle at bottom left, rgba(144, 0, 40, 0.03), transparent),
+                #f8fafc;
+}
+
+.premium-card-shadow {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.05),
+                0 0 0 1px rgba(0, 0, 0, 0.01);
+}
+
+.inner-glow:focus-within {
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.03), 0 0 0 4px rgba(144, 0, 40, 0.05);
+}
+
+/* Staggered Animation Delays */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+
+/* Custom Scrollbar for premium feel */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e2e8f0;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #cbd5e1;
+}
+
+/* Hides body during print to allow iframe-based professional printing */
+@media print {
+    body {
+        display: none !important;
+    }
+}

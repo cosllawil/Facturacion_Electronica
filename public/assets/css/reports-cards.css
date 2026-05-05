@@ -1,0 +1,101 @@
+/* Professional Report Cards System */
+.rep-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .rep-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .rep-cards-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.rep-card {
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 1.25rem;
+    padding: 1.25rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rep-card__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+}
+
+.rep-card__icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rep-card__body {
+    margin-top: auto;
+}
+
+.rep-card__value {
+    font-size: 1.75rem; /* Base, will be overridden by inline if needed */
+    font-weight: 900;
+    line-height: 1;
+    color: #0f172a;
+    letter-spacing: -0.025em;
+}
+
+.rep-card__sub {
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 0.35rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.rep-card__bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+}
+
+/* Color Themes */
+/* Green - Emerald */
+.rep-card--green .rep-card__icon { background: #ecfdf5; color: #10b981; }
+.rep-card--green .rep-card__bar { background: #10b981; }
+
+/* Blue - Indigo/Blue */
+.rep-card--blue .rep-card__icon { background: #eff6ff; color: #3b82f6; }
+.rep-card--blue .rep-card__bar { background: #3b82f6; }
+
+/* Purple - Violet */
+.rep-card--purple .rep-card__icon { background: #f5f3ff; color: #8b5cf6; }
+.rep-card--purple .rep-card__bar { background: #8b5cf6; }
+
+/* Orange - Amber/Orange */
+.rep-card--orange .rep-card__icon { background: #fff7ed; color: #f59e0b; }
+.rep-card--orange .rep-card__bar { background: #f59e0b; }
+
+/* Utilities */
+.text-muted-foreground { color: #64748b; }
+.text-positive { color: #10b981; }
+.text-negative { color: #ef4444; }

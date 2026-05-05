@@ -1,0 +1,99 @@
+/* Aria IA - Premium Chat Styles */
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(1rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fade-in-up 0.5s ease-out forwards;
+}
+
+/* Custom transitions for burbujas */
+.prose table {
+    width: 100%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    background: transparent;
+}
+
+.prose th {
+    padding: 0.5rem;
+    text-align: left;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+    font-weight: 600;
+}
+
+.dark .prose th {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.prose td {
+    padding: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.dark .prose td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.prose tr:last-child td {
+    border-bottom: none;
+}
+
+/* Assistant bubble specific polish */
+.assistant-bubble {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.dark .assistant-bubble {
+    background: #1f2937; /* gray-800 */
+    border-color: #374151; /* gray-700 */
+}
+
+/* User bubble specific polish */
+.user-bubble {
+    background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+}
+
+/* Markdown typography refinements */
+.prose p {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+}
+
+.prose h1, .prose h2, .prose h3 {
+    font-weight: 700;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.prose ul, .prose ol {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    list-style-position: inside;
+}
+
+.prose li {
+    margin-bottom: 0.25rem;
+}
+
+.prose strong {
+    font-weight: 600;
+}

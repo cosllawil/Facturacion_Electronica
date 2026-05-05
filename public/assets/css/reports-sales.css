@@ -1,0 +1,423 @@
+/* Reports - Sales Specific Styles */
+
+.sv-kpi__bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+}
+
+/* TENDENCIA chart container */
+.sv-trend-wrap {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.sv-trend-chart {
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 140px;
+}
+
+.sv-trend-bar {
+    flex: 1;
+    border-radius: 3px 3px 0 0;
+    min-width: 2px;
+    transition: opacity .2s;
+    cursor: default;
+    position: relative;
+}
+
+.sv-trend-bar:hover {
+    opacity: .75;
+}
+
+.sv-trend-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: .4rem;
+}
+
+.sv-trend-lbl {
+    font-size: .62rem;
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+.sv-trend-legend {
+    display: flex;
+    gap: 1rem;
+    margin-top: .75rem;
+}
+
+.sv-legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.sv-legend-item {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    font-size: .75rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* POS vs ONLINE chart */
+.sv-posvsop-wrap {
+    width: 100%;
+    overflow: hidden;
+}
+
+.sv-bar-labels {
+    display: flex;
+    gap: 2px;
+    margin-top: .4rem;
+}
+
+.sv-bar-lbl {
+    flex: 1;
+    text-align: center;
+    font-size: .55rem;
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+/* DONUT */
+.sv-donut-wrap {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.sv-donut-svg {
+    flex-shrink: 0;
+}
+
+.sv-donut-items {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+}
+
+.sv-donut-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sv-donut-item-left {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.sv-donut-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.sv-donut-name {
+    font-size: .8rem;
+    color: #374151;
+    font-weight: 500;
+}
+
+.sv-donut-pct {
+    font-size: .8rem;
+    color: #111827;
+    font-weight: 700;
+}
+
+/* SUCURSAL barras */
+.sv-suc-list {
+    display: flex;
+    flex-direction: column;
+    gap: .85rem;
+}
+
+.sv-suc-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: .3rem;
+}
+
+.sv-suc-name {
+    font-size: .82rem;
+    color: #374151;
+    font-weight: 600;
+}
+
+.sv-suc-total {
+    font-size: .82rem;
+    color: #111827;
+    font-weight: 700;
+}
+
+.sv-suc-track {
+    height: 10px;
+    background: #f3f4f6;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.sv-suc-fill {
+    height: 100%;
+    border-radius: 99px;
+    background: #10b981;
+    transition: width .4s;
+}
+
+/* CANAL DISTRIBUCIÓN */
+.sv-canal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sv-canal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .35rem;
+}
+
+.sv-canal-label {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .85rem;
+    color: #374151;
+    font-weight: 600;
+}
+
+.sv-canal-count {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #111827;
+}
+
+.sv-canal-track {
+    height: 8px;
+    background: #f3f4f6;
+    border-radius: 99px;
+    overflow: hidden;
+    margin-bottom: .2rem;
+}
+
+.sv-canal-fill {
+    height: 100%;
+    border-radius: 99px;
+    transition: width .4s;
+}
+
+.sv-canal-pct {
+    font-size: .72rem;
+    color: #9ca3af;
+    text-align: right;
+}
+
+.sv-canal-total {
+    display: flex;
+    justify-content: space-between;
+    padding-top: .75rem;
+    border-top: 1px solid #f3f4f6;
+    font-size: .82rem;
+}
+
+.sv-canal-total span:last-child {
+    font-weight: 700;
+    color: #111827;
+}
+
+/* SUNAT vs INTERNOS */
+.sv-sunat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sv-sunat-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .4rem;
+}
+
+.sv-sunat-name {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .85rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.sv-sunat-val {
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.sv-sunat-sub {
+    font-size: .72rem;
+    color: #9ca3af;
+    margin-bottom: .35rem;
+}
+
+.sv-sunat-track {
+    height: 8px;
+    background: #f3f4f6;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.sv-sunat-fill {
+    height: 100%;
+    border-radius: 99px;
+    transition: width .4s;
+}
+
+.sv-sunat-totals {
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    padding-top: .75rem;
+    border-top: 1px solid #f3f4f6;
+    margin-top: .5rem;
+}
+
+.sv-sunat-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: .82rem;
+}
+
+.sv-sunat-row span:last-child {
+    font-weight: 700;
+    color: #111827;
+}
+
+/* TABLE Ventas por Día */
+.sv-table-badge {
+    font-size: .72rem;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.sv-td-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: .3rem;
+    background: #f3f4f6;
+    border-radius: 99px;
+    padding: .2rem .6rem;
+    font-size: .75rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.sv-td-badge svg {
+    color: #6366f1;
+}
+
+.sv-td-badge--online svg {
+    color: #f59e0b;
+}
+
+.sv-pct-bar {
+    height: 6px;
+    background: #f3f4f6;
+    border-radius: 99px;
+    overflow: hidden;
+    margin-top: .25rem;
+}
+
+.sv-pct-fill {
+    height: 100%;
+    background: #6366f1;
+    border-radius: 99px;
+}
+
+.sv-pg-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .55rem 1.1rem;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 99px;
+    background: #fff;
+    font-size: .72rem;
+    font-weight: 800;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    text-decoration: none;
+    transition: border-color .15s, background .15s;
+    cursor: pointer;
+}
+
+.sv-pg-pill:hover {
+    border-color: #d1d5db;
+    background: #f9fafb;
+}
+
+.sv-pg-pill.disabled {
+    opacity: .35;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+.sv-pg-active {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: .55rem;
+    background: #8b0032;
+    color: #fff;
+    font-size: .88rem;
+    font-weight: 800;
+    box-shadow: 0 2px 8px rgba(139, 0, 50, .3);
+}
+
+/* Hora / Vendedores */
+.sv-hora-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 90px;
+    padding-top: 10px;
+}
+
+.sv-hora-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.sv-hora-bar {
+    width: 100%;
+    border-radius: 2px 2px 0 0;
+    transition: opacity .2s;
+}
+
+.sv-hora-bar:hover {
+    opacity: .8;
+}
+
+.sv-vend-table-wrap table.sv-table thead th {
+    background: #000000;
+    color: white;
+
+}
